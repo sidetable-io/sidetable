@@ -1,0 +1,9 @@
+/sidetable
+/sidetable.exe
+/dist/
+*.xlsx
+!testdata/*.xlsx
+/out/
+# local build files for environments without the Go module proxy
+dev.mod
+dev.sum

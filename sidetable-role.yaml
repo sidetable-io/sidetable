@@ -1,0 +1,21 @@
+# Minimal read-only custom role for the Sidetable CLI.
+# None of these permissions can read data inside buckets, disks or VMs.
+#
+#   gcloud iam roles create sidetableReader --organization=ORG_ID --file=sidetable-role.yaml
+#   gcloud organizations add-iam-policy-binding ORG_ID \
+#     --member=user:you@example.com --role=organizations/ORG_ID/roles/sidetableReader
+title: Sidetable inventory reader
+description: Read-only access to resource metadata for the Sidetable CLI
+stage: GA
+includedPermissions:
+  - resourcemanager.organizations.get
+  - resourcemanager.folders.get
+  - resourcemanager.folders.list
+  - resourcemanager.projects.get
+  - resourcemanager.projects.list
+  - compute.instances.list
+  - compute.disks.list
+  - compute.machineTypes.get
+  - storage.buckets.list
+  - storage.buckets.getIamPolicy
+  - monitoring.timeSeries.list

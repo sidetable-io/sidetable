@@ -23,9 +23,9 @@ sidetable --org 123456789012 --update inventory.xlsx
 Wrote inventory.xlsx
 ```
 
-> **Status:** Google Cloud is supported today. AWS and Azure are on the roadmap.
-> A hosted version with a shared online table, change history, alerts and
-> savings tracking is coming at [sidetable.io](https://sidetable.io).
+> The CLI covers Google Cloud. For AWS and Azure, and a shared online table
+> with change history, alerts and savings tracking, see
+> [sidetable.io](https://sidetable.io).
 
 ## What you get
 
@@ -135,7 +135,9 @@ Compute Engine API is not enabled are counted as having no VMs.
   Custom images may not carry one.
 * Memory utilization is not included. It needs the Ops Agent.
 
-## Roadmap
+## CLI roadmap
+
+Planned additions to the open-source CLI:
 
 - [ ] AWS: EC2, EBS, S3
 - [ ] Azure: VMs, managed disks, storage accounts
